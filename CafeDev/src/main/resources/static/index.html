@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café Dev ☕</title>
+<link
+	href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+	rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<h1>✨ Café Dev ✨</h1>
+		<p>Anotando pedidos com elegância e praticidade</p>
+	</header>
+
+	<main class="container">
+		<section class="card">
+			<h2>🤎 Clientes</h2>
+			<div class="form-group">
+				<input type="text" id="nomeCliente" placeholder="Nome do Cliente"
+					required> <input type="email" id="emailCliente"
+					placeholder="E-mail (ex: ana@email.com)" required>
+				<button onclick="cadastrarCliente()">Cadastrar Cliente 🕊️</button>
+			</div>
+			<div class="list-container">
+				<h3>Lista de Clientes</h3>
+				<div style="display: flex; gap: 10px; margin-bottom: 15px;">
+					<input type="text" id="buscaNome" placeholder="Buscar por nome..."
+						style="flex: 1;">
+					<button onclick="buscarCliente()"
+						style="padding: 10px; font-size: 0.9rem;">Buscar 🔍</button>
+					<button onclick="carregarClientes()"
+						style="padding: 10px; font-size: 0.9rem; background-color: var(--sakura);">Limpar
+						🧹</button>
+				</div>
+				<ul id="listaClientes"></ul>
+			</div>
+		</section>
+
+		<section class="card">
+			<h2>🍰 Pedidos</h2>
+			<div class="form-group">
+				<select id="selectCliente">
+					<option value="">Selecione um Cliente...</option>
+				</select> <input type="text" id="descricaoPedido"
+					placeholder="O que vai pedir? (Ex: 1 Expresso)" required> <input
+					type="number" id="valorPedido" placeholder="Valor Total (R$)"
+					step="0.01" required>
+				<button onclick="cadastrarPedido()">Anotar Pedido ☕</button>
+			</div>
+			<div class="list-container">
+				<h3>Lista de Pedidos</h3>
+				<ul id="listaPedidos"></ul>
+			</div>
+		</section>
+	</main>
+
+	<script src="app.js"></script>
+</body>
+</html>
